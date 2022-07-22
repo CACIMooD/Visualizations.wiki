@@ -2,11 +2,7 @@
 
 # Articles
 
-[How To use Custom Visualizations in your solution](How-To-use-Custom-Visualizations-in-your-solution)
-
-[How To use Custom Visualizations for Web Users](How-To-use-Custom-Visualizations-for-web-users)
-
-[How To develop your own Custom Visualizations](How-To-develop-Custom-Visualizations)
+[How To use Custom Visualizations](How-To)
 
 [Improving Custom Visualization layout](Improving-Custom-Visualization-Layout)
 
